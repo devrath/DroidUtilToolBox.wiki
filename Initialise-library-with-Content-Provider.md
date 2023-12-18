@@ -2,10 +2,10 @@
 
 | **`𝚂𝚝𝚎𝚙𝚜`** |
 | ------------------------------ |
-| [`𝙰𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 𝚘𝚏 𝚞𝚜𝚒𝚗𝚐 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝙿𝚛𝚘𝚟𝚒𝚍𝚎𝚛𝚜 𝚏𝚘𝚛 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗`]() |
-| [`𝙳𝚒𝚜𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 𝚘𝚏 𝚞𝚜𝚒𝚗𝚐 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝙿𝚛𝚘𝚟𝚒𝚍𝚎𝚛𝚜 𝚏𝚘𝚛 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗`]() |
-| [`𝙲𝚘𝚖𝚙𝚊𝚛𝚒𝚗𝚐 𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚍𝚒𝚜𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 - 𝚘𝚞𝚛 𝚌𝚘𝚗𝚌𝚕𝚞𝚜𝚒𝚘𝚗`]() |
-| [`𝚂𝚝𝚎𝚙𝚜 𝙸𝚗𝚟𝚘𝚕𝚟𝚎𝚍 𝚒𝚗 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗`]() |
+| [`𝙰𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 𝚘𝚏 𝚞𝚜𝚒𝚗𝚐 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝙿𝚛𝚘𝚟𝚒𝚍𝚎𝚛𝚜 𝚏𝚘𝚛 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗`](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-Content-Provider#%F0%9D%99%B0%F0%9D%9A%8D%F0%9D%9A%9F%F0%9D%9A%8A%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8A%F0%9D%9A%90%F0%9D%9A%8E%F0%9D%9A%9C-%F0%9D%9A%98%F0%9D%9A%8F-%F0%9D%9A%9E%F0%9D%9A%9C%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%90-%F0%9D%99%B2%F0%9D%9A%98%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%97%F0%9D%9A%9D-%F0%9D%99%BF%F0%9D%9A%9B%F0%9D%9A%98%F0%9D%9A%9F%F0%9D%9A%92%F0%9D%9A%8D%F0%9D%9A%8E%F0%9D%9A%9B%F0%9D%9A%9C-%F0%9D%9A%8F%F0%9D%9A%98%F0%9D%9A%9B-%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%92%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%8A%F0%9D%9A%95%F0%9D%9A%92%F0%9D%9A%A3%F0%9D%9A%8A%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%98%F0%9D%9A%97) |
+| [`𝙳𝚒𝚜𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 𝚘𝚏 𝚞𝚜𝚒𝚗𝚐 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝙿𝚛𝚘𝚟𝚒𝚍𝚎𝚛𝚜 𝚏𝚘𝚛 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗`](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-Content-Provider#%F0%9D%99%B3%F0%9D%9A%92%F0%9D%9A%9C%F0%9D%9A%8A%F0%9D%9A%8D%F0%9D%9A%9F%F0%9D%9A%8A%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8A%F0%9D%9A%90%F0%9D%9A%8E%F0%9D%9A%9C-%F0%9D%9A%98%F0%9D%9A%8F-%F0%9D%9A%9E%F0%9D%9A%9C%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%90-%F0%9D%99%B2%F0%9D%9A%98%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%97%F0%9D%9A%9D-%F0%9D%99%BF%F0%9D%9A%9B%F0%9D%9A%98%F0%9D%9A%9F%F0%9D%9A%92%F0%9D%9A%8D%F0%9D%9A%8E%F0%9D%9A%9B%F0%9D%9A%9C-%F0%9D%9A%8F%F0%9D%9A%98%F0%9D%9A%9B-%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%92%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%8A%F0%9D%9A%95%F0%9D%9A%92%F0%9D%9A%A3%F0%9D%9A%8A%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%98%F0%9D%9A%97) |
+| [`𝙲𝚘𝚖𝚙𝚊𝚛𝚒𝚗𝚐 𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚍𝚒𝚜𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 - 𝚘𝚞𝚛 𝚌𝚘𝚗𝚌𝚕𝚞𝚜𝚒𝚘𝚗`](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-Content-Provider#%F0%9D%99%B2%F0%9D%9A%98%F0%9D%9A%96%F0%9D%9A%99%F0%9D%9A%8A%F0%9D%9A%9B%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%90-%F0%9D%9A%8A%F0%9D%9A%8D%F0%9D%9A%9F%F0%9D%9A%8A%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8A%F0%9D%9A%90%F0%9D%9A%8E%F0%9D%9A%9C-%F0%9D%9A%8A%F0%9D%9A%97%F0%9D%9A%8D-%F0%9D%9A%8D%F0%9D%9A%92%F0%9D%9A%9C%F0%9D%9A%8A%F0%9D%9A%8D%F0%9D%9A%9F%F0%9D%9A%8A%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8A%F0%9D%9A%90%F0%9D%9A%8E%F0%9D%9A%9C---%F0%9D%9A%98%F0%9D%9A%9E%F0%9D%9A%9B-%F0%9D%9A%8C%F0%9D%9A%98%F0%9D%9A%97%F0%9D%9A%8C%F0%9D%9A%95%F0%9D%9A%9E%F0%9D%9A%9C%F0%9D%9A%92%F0%9D%9A%98%F0%9D%9A%97) |
+| [`𝚂𝚝𝚎𝚙𝚜 𝙸𝚗𝚟𝚘𝚕𝚟𝚎𝚍 𝚒𝚗 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗`](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-Content-Provider#%F0%9D%9A%82%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%99%F0%9D%9A%9C-%F0%9D%99%B8%F0%9D%9A%97%F0%9D%9A%9F%F0%9D%9A%98%F0%9D%9A%95%F0%9D%9A%9F%F0%9D%9A%8E%F0%9D%9A%8D-%F0%9D%9A%92%F0%9D%9A%97-%F0%9D%99%B8%F0%9D%9A%97%F0%9D%9A%92%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%8A%F0%9D%9A%95%F0%9D%9A%92%F0%9D%9A%A3%F0%9D%9A%8A%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%98%F0%9D%9A%97) |
 
 </div>
 
@@ -41,7 +41,8 @@ While using a `ContentProvider` for library initialization in Android can offer 
 8. **Potential for Misuse**: Developers who are not familiar with the specific design choice may misunderstand the purpose of the `ContentProvider` and misuse it for purposes other than library initialization.
 
 ## `𝙲𝚘𝚖𝚙𝚊𝚛𝚒𝚗𝚐 𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 𝚊𝚗𝚍 𝚍𝚒𝚜𝚊𝚍𝚟𝚊𝚗𝚝𝚊𝚐𝚎𝚜 - 𝚘𝚞𝚛 𝚌𝚘𝚗𝚌𝚕𝚞𝚜𝚒𝚘𝚗`
-In conclusion, while there may be scenarios where using a `ContentProvider` for library initialization makes sense, it's essential to carefully weigh the advantages and disadvantages. Consider whether this approach aligns with best practices, readability, and maintainability, and be aware of the potential trade-offs associated with deviating from more conventional patterns in Android development.
+* In conclusion, while there may be scenarios where using a `ContentProvider` for library initialization makes sense
+* It's essential to carefully weigh the advantages and disadvantages. Consider whether this approach aligns with best practices, readability, and maintainability, and be aware of the potential trade-offs associated with deviating from more conventional patterns in Android development.
 
 ## `𝚂𝚝𝚎𝚙𝚜 𝙸𝚗𝚟𝚘𝚕𝚟𝚎𝚍 𝚒𝚗 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗`
 <div align="left">
