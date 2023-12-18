@@ -12,34 +12,55 @@
 ### `𝙳𝚘𝚌𝚞𝚖𝚎𝚗𝚝𝚊𝚝𝚒𝚘𝚗`
 [𝙰𝚗𝚍𝚛𝚘𝚒𝚍 𝙳𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛𝚜 𝙳𝚘𝚌𝚞𝚖𝚎𝚗𝚝𝚊𝚝𝚒𝚘𝚗](https://developer.android.com/topic/libraries/app-startup)
 
-### `𝚂𝚝𝚎𝚙𝚜 𝚘𝚗 𝚞𝚜𝚊𝚐𝚎`
+### `𝚂𝚝𝚎𝚙𝚜: 𝚆𝚑𝚎𝚗 𝚂𝚒𝚗𝚐𝚕𝚎 𝙸𝚗𝚒𝚝𝚒𝚕𝚒𝚣𝚎𝚛 𝚊𝚛𝚎 𝚒𝚗𝚟𝚘𝚕𝚟𝚎𝚍`
 ```
-𝟷. 𝙲𝚛𝚎𝚊𝚝𝚎 𝚊𝚗 𝙰𝚙𝚙 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚌𝚕𝚊𝚜𝚜
-𝟸. 𝚁𝚎𝚐𝚒𝚜𝚝𝚎𝚛 𝚝𝚑𝚎 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚒𝚗 𝚝𝚑𝚎 𝙰𝚗𝚍𝚛𝚘𝚒𝚍𝙼𝚊𝚗𝚒𝚏𝚎𝚜𝚝.𝚡𝚖𝚕
+𝟷. 𝚂𝚒𝚗𝚐𝚕𝚎𝚝𝚘𝚗 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞𝚛 𝚕𝚒𝚋𝚛𝚊𝚛𝚢 𝚝𝚑𝚊𝚝 𝚒𝚜 𝚞𝚜𝚎𝚍 𝚝𝚘 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎 𝚝𝚑𝚎 𝚕𝚒𝚋𝚛𝚊𝚛𝚢
+𝟸. 𝙲𝚛𝚎𝚊𝚝𝚎 𝚊𝚗 𝙰𝚙𝚙 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚌𝚕𝚊𝚜𝚜
 𝟹. 𝙲𝚘𝚗𝚏𝚒𝚐𝚞𝚛𝚎 𝚝𝚑𝚎 𝙰𝚙𝚙 𝚂𝚝𝚊𝚛𝚝𝚞𝚙 𝙻𝚒𝚋𝚛𝚊𝚛𝚢 𝚒𝚗 𝚝𝚑𝚎 𝙰𝚙𝚙𝚕𝚒𝚌𝚊𝚝𝚒𝚘𝚗 𝚌𝚕𝚊𝚜𝚜
 ```
- ### `𝚃𝚊𝚐𝚜 𝚒𝚗 𝚖𝚊𝚗𝚒𝚏𝚎𝚜𝚝`
-```gradle
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
-    <application
-        tools:node="merge">
-        <provider
-            android:name="androidx.startup.InitializationProvider"
-            android:authorities="${applicationId}.androidx-startup"
-            android:exported="false"
-            tools:node="merge">
-            <meta-data
-                android:name="com.istudio.lib_utils.sdkConfig.SDKInitializer"
-                android:value="initializer" />
-        </provider>
-    </application>
-</manifest>
+#### `𝚂𝚒𝚗𝚐𝚕𝚎𝚝𝚘𝚗 𝚏𝚛𝚘𝚖 𝚢𝚘𝚞𝚛 𝚕𝚒𝚋𝚛𝚊𝚛𝚢 𝚝𝚑𝚊𝚝 𝚒𝚜 𝚞𝚜𝚎𝚍 𝚝𝚘 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎 𝚝𝚑𝚎 𝚕𝚒𝚋𝚛𝚊𝚛𝚢`
+
+```kotlin
+object SDKConfig {
+    // Context
+    private lateinit var context: Context
+
+    /** ******************** Context ******************** **/
+    fun initContext(context: Context) { SDKConfig.context = context }
+
+    fun getContext(): Context {
+        if (!SDKConfig::context.isInitialized) {
+            throw UninitializedPropertyAccessException("Util library is not initialized")
+        }
+        return context
+    }
+    /** ******************** Context ******************** **/
+}
 ```
-𝚆𝚒𝚝𝚑 𝚝𝚑𝚎 𝚋𝚎𝚕𝚘𝚠 𝚙𝚛𝚘𝚙𝚎𝚛𝚝𝚒𝚎𝚜, 𝙰𝚙𝚙 𝚂𝚝𝚊𝚛𝚝𝚞𝚙 𝚠𝚒𝚕𝚕 𝚍𝚒𝚜𝚌𝚘𝚟𝚎𝚛 𝚝𝚑𝚎 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚌𝚕𝚊𝚜𝚜 𝚊𝚗𝚍 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎 𝚒𝚝 𝚊𝚞𝚝𝚘𝚖𝚊𝚝𝚒𝚌𝚊𝚕𝚕𝚢 𝚊𝚝 𝚊𝚙𝚙𝚕𝚒𝚌𝚊𝚝𝚒𝚘𝚗 𝚜𝚝𝚊𝚛𝚝𝚞𝚙.
-* `<𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛>` ---------> 𝚛𝚎𝚐𝚒𝚜𝚝𝚎𝚛𝚜 𝚝𝚑𝚎 𝚌𝚘𝚗𝚝𝚎𝚗𝚝 𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 𝚜𝚞𝚙𝚙𝚕𝚒𝚎𝚍 𝚋𝚢 𝙰𝚙𝚙 𝚂𝚝𝚊𝚛𝚝𝚞𝚙, 𝚠𝚑𝚒𝚌𝚑 𝚒𝚜 𝚌𝚊𝚕𝚕𝚎𝚍 "𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗𝙿𝚛𝚘𝚟𝚒𝚍𝚎𝚛". 
-* `<𝚖𝚎𝚝𝚊-𝚍𝚊𝚝𝚊>` --------> 𝚛𝚎𝚐𝚒𝚜𝚝𝚎𝚛𝚜 𝚝𝚑𝚎 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚠𝚎 𝚌𝚛𝚎𝚊𝚝𝚎𝚍 𝚊𝚋𝚘𝚟𝚎. 
-* `𝚊𝚗𝚍𝚛𝚘𝚒𝚍:𝚟𝚊𝚕𝚞𝚎` ------> 𝚃𝚑𝚒𝚜 𝚒𝚜 𝚒𝚖𝚙𝚘𝚛𝚝𝚊𝚗𝚝 𝚋𝚎𝚌𝚊𝚞𝚜𝚎 𝙰𝚙𝚙 𝚂𝚝𝚊𝚛𝚝𝚞𝚙 𝚞𝚜𝚎𝚜 𝚝𝚑𝚒𝚜 𝚜𝚝𝚛𝚒𝚗𝚐 𝚝𝚘 𝚏𝚒𝚕𝚝𝚎𝚛 𝚘𝚞𝚝 𝚖𝚎𝚝𝚊𝚍𝚊𝚝𝚊 𝚝𝚊𝚐𝚜 𝚝𝚑𝚊𝚝 𝚍𝚘 𝚗𝚘𝚝 𝚌𝚘𝚗𝚝𝚊𝚒𝚗 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛𝚜.
-* `𝚝𝚘𝚘𝚕𝚜:𝚗𝚘𝚍𝚎="𝚖𝚎𝚛𝚐𝚎` --> 𝚄𝚜𝚎𝚍 𝚝𝚘 𝚖𝚎𝚛𝚐𝚎 𝚝𝚑𝚒𝚜 𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 𝚠𝚒𝚝𝚑 𝚊𝚙𝚙𝚕𝚒𝚌𝚊𝚝𝚒𝚘𝚗 𝚖𝚊𝚗𝚒𝚏𝚎𝚜𝚝 𝚠𝚑𝚎𝚗 𝚞𝚜𝚎𝚍.
-* `𝚝𝚘𝚘𝚕𝚜:𝚗𝚘𝚍𝚎="𝚛𝚎𝚖𝚘𝚟𝚎` -> 𝙲𝚘𝚖𝚙𝚘𝚗𝚎𝚗𝚝𝚜 𝚝𝚑𝚊𝚝 𝚊𝚛𝚎 𝚍𝚒𝚜𝚌𝚘𝚟𝚎𝚛𝚎𝚍 𝚝𝚑𝚛𝚘𝚞𝚐𝚑 𝚖𝚎𝚝𝚊𝚍𝚊𝚝𝚊 𝚝𝚊𝚐𝚜 𝚊𝚛𝚎 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚍 𝚊𝚞𝚝𝚘𝚖𝚊𝚝𝚒𝚌𝚊𝚕𝚕𝚢, 𝚃𝙾 𝚍𝚒𝚜𝚊𝚋𝚕𝚎 𝚒𝚝 𝚠𝚎 𝚊𝚍𝚍 𝚊𝚜 𝚋𝚎𝚕𝚘𝚠.
+#### `𝙲𝚛𝚎𝚊𝚝𝚎 𝚊𝚗 𝙰𝚙𝚙 𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚌𝚕𝚊𝚜𝚜`
+```kotlin
+class SDKInitializer : Initializer<Unit> {
+    override fun create(context: Context) {
+        // Initialize the SDK here
+        SDKConfig.initContext(context)
+    }
+
+    override fun dependencies(): List<Class<out Initializer<*>>> {
+        // Define dependencies here if needed
+        return emptyList()
+    }
+}
+```
+#### `𝙲𝚘𝚗𝚏𝚒𝚐𝚞𝚛𝚎 𝚝𝚑𝚎 𝙰𝚙𝚙 𝚂𝚝𝚊𝚛𝚝𝚞𝚙 𝙻𝚒𝚋𝚛𝚊𝚛𝚢 𝚒𝚗 𝚝𝚑𝚎 𝙰𝚙𝚙𝚕𝚒𝚌𝚊𝚝𝚒𝚘𝚗 𝚌𝚕𝚊𝚜𝚜`
+```kotlin
+class MyApplication : Application() {
+    override fun onCreate() {
+        super.onCreate()
+        AppInitializer.getInstance(this).initializeComponent(SDKInitializer::class.java)
+    }
+}
+```
+
+
+
+
