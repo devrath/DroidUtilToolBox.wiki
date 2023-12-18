@@ -73,5 +73,30 @@ class MyApplication : Application() {
 
 # `𝚆𝚑𝚎𝚗 𝚖𝚞𝚕𝚝𝚒𝚙𝚕𝚎 𝚒𝚗𝚒𝚝𝚒𝚕𝚒𝚣𝚎𝚛𝚜 𝚊𝚛𝚎 𝚒𝚗𝚟𝚘𝚕𝚟𝚎𝚍`
 
+𝙸𝚗 𝚝𝚑𝚒𝚜 𝚎𝚡𝚊𝚖𝚙𝚕𝚎:
 
+* 𝙳𝚎𝚙𝚎𝚗𝚍𝚎𝚗𝚌𝚢𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚜 𝚏𝚒𝚛𝚜𝚝 𝚊𝚜 𝚒𝚝 𝚑𝚊𝚜 𝚗𝚘 𝚍𝚎𝚙𝚎𝚗𝚍𝚎𝚗𝚌𝚒𝚎𝚜.
+* 𝙼𝚢𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚜 𝚘𝚗𝚕𝚢 𝚒𝚏 𝙳𝚎𝚙𝚎𝚗𝚍𝚎𝚗𝚌𝚢𝙸𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛 𝚑𝚊𝚜 𝚜𝚞𝚌𝚌𝚎𝚜𝚜𝚏𝚞𝚕𝚕𝚢 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚍.
+
+𝚃𝚑𝚒𝚜 𝚎𝚗𝚜𝚞𝚛𝚎𝚜 𝚝𝚑𝚊𝚝 𝚍𝚎𝚙𝚎𝚗𝚍𝚎𝚗𝚌𝚒𝚎𝚜 𝚊𝚛𝚎 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚍 𝚒𝚗 𝚝𝚑𝚎 𝚌𝚘𝚛𝚛𝚎𝚌𝚝 𝚘𝚛𝚍𝚎𝚛. 𝙸𝚏 𝚝𝚑𝚎𝚛𝚎 𝚊𝚛𝚎 𝚖𝚘𝚛𝚎 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚛𝚜, 𝚢𝚘𝚞 𝚌𝚊𝚗 𝚎𝚡𝚝𝚎𝚗𝚍 𝚝𝚑𝚎 𝚕𝚒𝚜𝚝 𝚒𝚗 𝚝𝚑𝚎 𝚍𝚎𝚙𝚎𝚗𝚍𝚎𝚗𝚌𝚒𝚎𝚜 𝚖𝚎𝚝𝚑𝚘𝚍 𝚊𝚌𝚌𝚘𝚛𝚍𝚒𝚗𝚐𝚕𝚢, 𝚜𝚙𝚎𝚌𝚒𝚏𝚢𝚒𝚗𝚐 𝚝𝚑𝚎 𝚘𝚛𝚍𝚎𝚛 𝚒𝚗 𝚠𝚑𝚒𝚌𝚑 𝚝𝚑𝚎𝚢 𝚜𝚑𝚘𝚞𝚕𝚍 𝚋𝚎 𝚒𝚗𝚒𝚝𝚒𝚊𝚕𝚒𝚣𝚎𝚍.
+
+
+```kotlin
+public class MyInitializer implements Initializer<Unit> {
+
+    @NonNull
+    @Override
+    public Unit create(@NonNull Context context) {
+        // Initialization logic for MyInitializer
+        return Unit.INSTANCE;
+    }
+
+    @NonNull
+    @Override
+    public List<Class<? extends Initializer<?>>> dependencies() {
+        // Specify dependencies if needed
+        return Collections.singletonList(DependencyInitializer.class);
+    }
+}
+```
 
