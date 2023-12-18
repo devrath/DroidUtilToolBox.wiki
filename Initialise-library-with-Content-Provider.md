@@ -11,7 +11,7 @@
 </div>
 
 
-### ``𝚂𝚝𝚎𝚙-𝟷` - `𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝚂𝙳𝙺 𝚒𝚗𝚝 𝚌𝚕𝚊𝚜𝚜`
+### `𝚂𝚝𝚎𝚙-𝟷 - 𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝚂𝙳𝙺 𝚒𝚗𝚝 𝚌𝚕𝚊𝚜𝚜`
 * We shall keep this as a singleton where we can keep the instances of variables that can be used throughout the project.
 * One example of this is keeping the `context` in one place.
 
@@ -32,7 +32,7 @@ object SDKConfig {
     /** ******************** Context ******************** **/
 }
 ```
-### `𝚂𝚝𝚎𝚙-𝟸` - `𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛`
+### `𝚂𝚝𝚎𝚙-𝟸 - 𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛`
 * In the content provider, we have access to `context` of the application.
 * We shall use the class `SDKConfig` to initialize the function `initContext` here.
 
@@ -62,7 +62,7 @@ class MyStartupProvider : ContentProvider() {
 }
 ```
 
-### `𝚂𝚝𝚎𝚙-𝟹` - `𝙰𝚍𝚍 𝚝𝚑𝚎 𝚎𝚗𝚝𝚛𝚢 𝚒𝚗 𝚝𝚑𝚎 𝚖𝚊𝚗𝚒𝚏𝚎𝚜𝚝 𝚘𝚏 𝚝𝚑𝚎 𝚕𝚒𝚋𝚛𝚊𝚛𝚢`
+### `𝚂𝚝𝚎𝚙-𝟹 - 𝙰𝚍𝚍 𝚝𝚑𝚎 𝚎𝚗𝚝𝚛𝚢 𝚒𝚗 𝚝𝚑𝚎 𝚖𝚊𝚗𝚒𝚏𝚎𝚜𝚝 𝚘𝚏 𝚝𝚑𝚎 𝚕𝚒𝚋𝚛𝚊𝚛𝚢`
 
 ```kotlin
 <?xml version="1.0" encoding="utf-8"?>
