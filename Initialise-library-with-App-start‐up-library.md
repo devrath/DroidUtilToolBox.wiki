@@ -2,10 +2,10 @@
 
 | **`𝙲𝚘𝚗𝚝𝚎𝚗𝚝𝚜`** |
 | ------------------------------ |
-| [𝚆𝚑𝚊𝚝 𝚒𝚜 𝚝𝚑𝚎 𝙰𝚙𝚙 𝚂𝚝𝚊𝚛𝚝𝚞𝚙 𝙻𝚒𝚋𝚛𝚊𝚛𝚢]() |
-| [𝙳𝚘𝚌𝚞𝚖𝚎𝚗𝚝𝚊𝚝𝚒𝚘𝚗]() |
-| [𝚆𝚑𝚎𝚗 𝚂𝚒𝚗𝚐𝚕𝚎 𝙸𝚗𝚒𝚝𝚒𝚕𝚒𝚣𝚎𝚛 𝚊𝚛𝚎 𝚒𝚗𝚟𝚘𝚕𝚟𝚎𝚍]() |
-| [𝚆𝚑𝚎𝚗 𝚖𝚞𝚕𝚝𝚒𝚙𝚕𝚎 𝚒𝚗𝚒𝚝𝚒𝚕𝚒𝚣𝚎𝚛𝚜 𝚊𝚛𝚎 𝚒𝚗𝚟𝚘𝚕𝚟𝚎𝚍]() |
+| [𝚆𝚑𝚊𝚝 𝚒𝚜 𝚝𝚑𝚎 𝙰𝚙𝚙 𝚂𝚝𝚊𝚛𝚝𝚞𝚙 𝙻𝚒𝚋𝚛𝚊𝚛𝚢](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-App-start%E2%80%90up-library#%F0%9D%9A%86%F0%9D%9A%91%F0%9D%9A%8A%F0%9D%9A%9D-%F0%9D%9A%92%F0%9D%9A%9C-%F0%9D%9A%9D%F0%9D%9A%91%F0%9D%9A%8E-%F0%9D%99%B0%F0%9D%9A%99%F0%9D%9A%99-%F0%9D%9A%82%F0%9D%9A%9D%F0%9D%9A%8A%F0%9D%9A%9B%F0%9D%9A%9D%F0%9D%9A%9E%F0%9D%9A%99-%F0%9D%99%BB%F0%9D%9A%92%F0%9D%9A%8B%F0%9D%9A%9B%F0%9D%9A%8A%F0%9D%9A%9B%F0%9D%9A%A2) |
+| [𝙳𝚘𝚌𝚞𝚖𝚎𝚗𝚝𝚊𝚝𝚒𝚘𝚗](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-App-start%E2%80%90up-library#%F0%9D%99%B3%F0%9D%9A%98%F0%9D%9A%8C%F0%9D%9A%9E%F0%9D%9A%96%F0%9D%9A%8E%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8A%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%98%F0%9D%9A%97) |
+| [𝚆𝚑𝚎𝚗 𝚂𝚒𝚗𝚐𝚕𝚎 𝙸𝚗𝚒𝚝𝚒𝚕𝚒𝚣𝚎𝚛 𝚊𝚛𝚎 𝚒𝚗𝚟𝚘𝚕𝚟𝚎𝚍](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-App-start%E2%80%90up-library#%F0%9D%9A%86%F0%9D%9A%91%F0%9D%9A%8E%F0%9D%9A%97-%F0%9D%9A%82%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%90%F0%9D%9A%95%F0%9D%9A%8E-%F0%9D%99%B8%F0%9D%9A%97%F0%9D%9A%92%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%95%F0%9D%9A%92%F0%9D%9A%A3%F0%9D%9A%8E%F0%9D%9A%9B-%F0%9D%9A%8A%F0%9D%9A%9B%F0%9D%9A%8E-%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%9F%F0%9D%9A%98%F0%9D%9A%95%F0%9D%9A%9F%F0%9D%9A%8E%F0%9D%9A%8D) |
+| [𝚆𝚑𝚎𝚗 𝚖𝚞𝚕𝚝𝚒𝚙𝚕𝚎 𝚒𝚗𝚒𝚝𝚒𝚕𝚒𝚣𝚎𝚛𝚜 𝚊𝚛𝚎 𝚒𝚗𝚟𝚘𝚕𝚟𝚎𝚍](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-App-start%E2%80%90up-library#%F0%9D%9A%86%F0%9D%9A%91%F0%9D%9A%8E%F0%9D%9A%97-%F0%9D%9A%96%F0%9D%9A%9E%F0%9D%9A%95%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%99%F0%9D%9A%95%F0%9D%9A%8E-%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%92%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%95%F0%9D%9A%92%F0%9D%9A%A3%F0%9D%9A%8E%F0%9D%9A%9B%F0%9D%9A%9C-%F0%9D%9A%8A%F0%9D%9A%9B%F0%9D%9A%8E-%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%9F%F0%9D%9A%98%F0%9D%9A%95%F0%9D%9A%9F%F0%9D%9A%8E%F0%9D%9A%8D) |
 
 </div>
 
