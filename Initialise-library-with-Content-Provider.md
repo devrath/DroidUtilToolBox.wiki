@@ -4,9 +4,9 @@
 
 | **`𝙲𝚘𝚗𝚝𝚎𝚗𝚝𝚜`** |
 | ------------------------------ |
-| [`𝚂𝚝𝚎𝚙-𝟷` - `𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝚂𝙳𝙺 𝚒𝚗𝚝 𝚌𝚕𝚊𝚜𝚜`]() |
-| [`𝚂𝚝𝚎𝚙-𝟸` - `𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛`]() |
-| [`𝚂𝚝𝚎𝚙-𝟹` - `𝙰𝚍𝚍 𝚝𝚑𝚎 𝚎𝚗𝚝𝚛𝚢 𝚒𝚗 𝚝𝚑𝚎 𝚖𝚊𝚗𝚒𝚏𝚎𝚜𝚝 𝚘𝚏 𝚝𝚑𝚎 𝚕𝚒𝚋𝚛𝚊𝚛𝚢`]() |
+| [`𝚂𝚝𝚎𝚙-𝟷` - `𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝚂𝙳𝙺 𝚒𝚗𝚝 𝚌𝚕𝚊𝚜𝚜`](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-Content-Provider#%F0%9D%9A%82%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%99-%F0%9D%9F%B7---%F0%9D%99%B3%F0%9D%9A%8E%F0%9D%9A%8F%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%8E-%F0%9D%9A%9D%F0%9D%9A%91%F0%9D%9A%8E-%F0%9D%9A%82%F0%9D%99%B3%F0%9D%99%BA-%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%9D-%F0%9D%9A%8C%F0%9D%9A%95%F0%9D%9A%8A%F0%9D%9A%9C%F0%9D%9A%9C) |
+| [`𝚂𝚝𝚎𝚙-𝟸` - `𝙳𝚎𝚏𝚒𝚗𝚎 𝚝𝚑𝚎 𝙲𝚘𝚗𝚝𝚎𝚗𝚝 𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛`](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-Content-Provider#%F0%9D%9A%82%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%99-%F0%9D%9F%B8---%F0%9D%99%B3%F0%9D%9A%8E%F0%9D%9A%8F%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%8E-%F0%9D%9A%9D%F0%9D%9A%91%F0%9D%9A%8E-%F0%9D%99%B2%F0%9D%9A%98%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%97%F0%9D%9A%9D-%F0%9D%9A%99%F0%9D%9A%9B%F0%9D%9A%98%F0%9D%9A%9F%F0%9D%9A%92%F0%9D%9A%8D%F0%9D%9A%8E%F0%9D%9A%9B) |
+| [`𝚂𝚝𝚎𝚙-𝟹` - `𝙰𝚍𝚍 𝚝𝚑𝚎 𝚎𝚗𝚝𝚛𝚢 𝚒𝚗 𝚝𝚑𝚎 𝚖𝚊𝚗𝚒𝚏𝚎𝚜𝚝 𝚘𝚏 𝚝𝚑𝚎 𝚕𝚒𝚋𝚛𝚊𝚛𝚢`](https://github.com/devrath/DroidUtilToolBox/wiki/Initialise-library-with-Content-Provider#%F0%9D%9A%82%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%99-%F0%9D%9F%B9---%F0%9D%99%B0%F0%9D%9A%8D%F0%9D%9A%8D-%F0%9D%9A%9D%F0%9D%9A%91%F0%9D%9A%8E-%F0%9D%9A%8E%F0%9D%9A%97%F0%9D%9A%9D%F0%9D%9A%9B%F0%9D%9A%A2-%F0%9D%9A%92%F0%9D%9A%97-%F0%9D%9A%9D%F0%9D%9A%91%F0%9D%9A%8E-%F0%9D%9A%96%F0%9D%9A%8A%F0%9D%9A%97%F0%9D%9A%92%F0%9D%9A%8F%F0%9D%9A%8E%F0%9D%9A%9C%F0%9D%9A%9D-%F0%9D%9A%98%F0%9D%9A%8F-%F0%9D%9A%9D%F0%9D%9A%91%F0%9D%9A%8E-%F0%9D%9A%95%F0%9D%9A%92%F0%9D%9A%8B%F0%9D%9A%9B%F0%9D%9A%8A%F0%9D%9A%9B%F0%9D%9A%A2) |
 
 </div>
 
